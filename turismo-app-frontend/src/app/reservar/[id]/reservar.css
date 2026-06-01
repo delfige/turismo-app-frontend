@@ -1,0 +1,339 @@
+.checkoutContainer {
+  display: flex;
+  padding-top: 10vh;
+  gap: 40px;
+  padding: 40px;
+  max-width: 1200px;
+  margin: auto;
+  background: #f7f7fb;
+  min-height: 100vh;
+}
+
+
+.checkoutLeft {
+  flex: 2;
+  padding-top: 5vh;
+}
+
+.title {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.userBox {
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.section {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.travelerCard {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.travelerCard input {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.addBtn {
+  margin-top: 10px;
+  padding: 10px 15px;
+  border: none;
+  background: #111;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+
+.infoBox {
+  margin-top: 20px;
+  padding: 15px;
+  background: #fff7e6;
+  border-left: 4px solid #ffb020;
+  border-radius: 10px;
+}
+
+
+.checkoutRight {
+  flex: 1;
+  position: sticky;
+  top: 20px;
+  height: fit-content;
+   padding-top: 10vh;
+}
+
+.summaryCard {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.summaryCard img {
+  width: 100%;
+  border-radius: 12px;
+  margin: 10px 0;
+}
+
+.priceLine {
+  margin-top: 10px;
+  color: #555;
+}
+
+.total {
+  font-size: 22px;
+  font-weight: bold;
+  margin: 15px 0;
+}
+
+.confirmBtn {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(135deg, #111, #333);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.smallText {
+  font-size: 12px;
+  color: #777;
+  margin-top: 10px;
+  text-align: center;
+}
+
+
+.checkoutContainer {
+  display: flex;
+  gap: 40px;
+  padding: 40px;
+  max-width: 1200px;
+  margin: auto;
+  background: #f6f7fb;
+  min-height: 100vh;
+}
+
+
+.checkoutLeft {
+  flex: 2;
+}
+
+.title {
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.subtitle {
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.userBox {
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.section {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.travelerCard {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.travelerCard input {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.addBtn {
+  margin-top: 10px;
+  padding: 10px;
+  background: #111;
+  color: white;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+}
+
+/* RIGHT */
+.checkoutRight {
+  flex: 1;
+  position: sticky;
+  top: 20px;
+  height: fit-content;
+}
+
+.summaryCard {
+  background: white;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.summaryCard img {
+  width: 100%;
+  border-radius: 12px;
+  margin: 10px 0;
+}
+
+.priceLine {
+  margin-top: 10px;
+  color: #666;
+}
+
+.total {
+  font-size: 22px;
+  font-weight: bold;
+  margin: 15px 0;
+}
+
+/* PAYMENT */
+.paymentBox {
+  margin-top: 20px;
+  padding: 15px;
+  background: #f9f9ff;
+  border-radius: 12px;
+}
+
+.paymentBox label {
+  display: block;
+  margin: 8px 0;
+  cursor: pointer;
+}
+
+.cardForm {
+  margin-top: 15px;
+}
+
+.cardForm input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.cardRow {
+  display: flex;
+  gap: 10px;
+}
+
+.cardRow input {
+  flex: 1;
+}
+
+.infoBoxSmall {
+  margin-top: 10px;
+  padding: 10px;
+  background: #fff7e6;
+  border-left: 4px solid #ffb020;
+  border-radius: 8px;
+}
+
+.errorText {
+  color: red;
+  font-size: 12px;
+}
+
+.confirmBtn {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(135deg, #111, #333);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  margin-top: 15px;
+  cursor: pointer;
+}
+
+.smallText {
+  font-size: 12px;
+  color: #777;
+  text-align: center;
+  margin-top: 10px;
+}
+
+@media (max-width: 1024px) {
+  .checkoutContainer {
+    flex-direction: column;
+    padding: 25px;
+  }
+
+  .checkoutRight {
+    position: relative;
+    top: 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .title {
+    font-size: 26px;
+  }
+
+  .travelerCard {
+    grid-template-columns: 1fr;
+  }
+
+  .cardRow {
+    flex-direction: column;
+  }
+
+  .section {
+    padding: 15px;
+  }
+
+  .summaryCard {
+    padding: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .checkoutContainer {
+    padding: 15px;
+  }
+
+  .title {
+    font-size: 22px;
+  }
+
+  .subtitle {
+    font-size: 14px;
+  }
+
+  .confirmBtn {
+    font-size: 14px;
+    padding: 10px;
+  }
+}

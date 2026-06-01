@@ -1,0 +1,66 @@
+.authContainer {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #fff;
+}
+
+.authCard {
+  width: 380px;
+  padding: 30px;
+  border-radius: 18px;
+  background: #F6F1E8;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  transition: all 0.3s ease;
+}
+
+.authToggle {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  background: #fff;
+  padding: 5px;
+  border-radius: 10px;
+}
+
+.authToggle button {
+  flex: 1;
+  padding: 8px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  border-radius: 8px;
+  font-weight: 500;
+}
+
+.authToggle .active {
+  background: #FF8B26;
+  color: white;
+}
+
+.authForm {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.authForm input {
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+}
+
+.authForm button {
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  background: #FF8B26;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.authForm button:hover {
+  opacity: 0.9;
+}

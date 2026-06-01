@@ -1,0 +1,306 @@
+.navbar{
+  position:fixed;
+
+  top:0;
+  left:0;
+
+  width:100%;
+
+  z-index:999;
+
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+
+  padding:18px 8%;
+
+  background:rgba(255,255,255,.85);
+
+  backdrop-filter:blur(15px);
+
+  border-bottom:1px solid rgba(0,0,0,.05);
+    
+  transition:.3s;
+}
+
+.logo{
+  font-size:32px;
+  font-weight:800;
+
+  color:var(--text);
+
+  letter-spacing:6px;
+}
+
+.logoContainer{
+  display:flex;
+  flex-direction:column;
+}
+
+.logoSubtitle{
+  font-size:12px;
+  color:#777;
+  letter-spacing:2px;
+     text-decoration:none;
+}
+
+.navActions{
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+
+.navActions button{
+  border:none;
+
+  background:rgba(255,255,255,.15);
+
+  backdrop-filter:blur(10px);
+
+ 
+
+  border-radius:999px;
+    COLOR: BLACK;
+  cursor:pointer;
+}
+
+.loginButton{
+  display:flex;
+  align-items:center;
+  gap:8px;
+
+  border:none;
+  background:transparent;
+
+  color:var(--text);
+
+  font-size:15px;
+  font-weight:600;
+
+  cursor:pointer;
+
+  transition:.3s;
+}
+
+.loginButton:hover{
+  color:var(--primary);
+}
+.cartButton{
+  position:relative;
+
+  width:48px;
+  height:48px;
+
+  border:none;
+
+  border-radius:50%;
+
+  background:var(--primary);
+
+  color:white;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  cursor:pointer;
+
+  transition:.3s;
+}
+.cartButton:hover{
+  transform:translateY(-2px);
+
+  box-shadow:
+  0 10px 20px rgba(255,139,38,.35);
+}
+.carritoDropdown{
+  position:absolute;
+
+  top:70px;
+  right:0;
+
+  width:340px;
+
+  background:white;
+
+  border-radius:20px;
+
+  padding:20px;
+
+  box-shadow:
+    0 20px 50px rgba(0,0,0,.12);
+
+  border:1px solid #eee;
+
+  z-index:999;
+}
+
+.carritoDropdown h4{
+  margin-bottom:15px;
+}
+
+.carritoItem{
+  display:flex;
+  gap:12px;
+
+  margin-bottom:15px;
+}
+
+.carritoItem img{
+  width:70px;
+  height:70px;
+
+  object-fit:cover;
+
+  border-radius:12px;
+}
+
+.carritoItem strong{
+  display:block;
+}
+
+.carritoItem p{
+  color:#666;
+  margin-top:4px;
+}
+.cartBadge{
+  position:absolute;
+
+  top:-6px;
+  right:-6px;
+
+  width:22px;
+  height:22px;
+
+  border-radius:50%;
+
+  background:#D94F8A;
+
+  color:white;
+
+  font-size:12px;
+  font-weight:700;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  border:2px solid white;
+}
+
+.carritoAcciones{
+  display:flex;
+  align-items:center;
+  gap:10px;
+
+  margin-top:10px;
+}
+
+.eliminarViajeBtn{
+  width:34px;
+  height:34px;
+
+  border:none;
+
+  border-radius:10px;
+
+  background:#f4f4f4;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  cursor:pointer;
+
+  transition:.3s;
+}
+
+.eliminarViajeBtn:hover{
+  background:#ffe8e8;
+}
+
+.reservarViajeBtn{
+  flex:1;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+
+  text-decoration:none;
+
+  background:var(--primary);
+
+  color:white;
+
+  padding:10px;
+
+  border-radius:10px;
+
+  font-size:14px;
+  font-weight:600;
+
+  transition:.3s;
+}
+
+.reservarViajeBtn:hover{
+  transform:translateY(-2px);
+}
+
+.carritoInfo{
+  flex:1;
+}
+
+.profileGroup {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.userMenuWrapper {
+  position: relative;
+}
+
+.userDropdown {
+  position: absolute;
+  top: 45px;
+  right: 0;
+
+  background: white;
+  border-radius: 12px;
+  padding: 10px;
+  width: 180px;
+
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+  z-index: 1000;
+}
+
+.userDropdown a {
+  padding: 8px;
+  border-radius: 8px;
+  text-decoration: none;
+  color: black;
+}
+
+.userDropdown a:hover {
+  background: #f3f3f3;
+}
+
+.logoutDropdownBtn {
+  background: none;
+  border: none;
+  text-align: left;
+  padding: 8px;
+  cursor: pointer;
+  color: red;
+  border-radius: 8px;
+}
+
+.logoutDropdownBtn:hover {
+  background: #ffecec;
+}

@@ -1,0 +1,23 @@
+:root {
+  --primary: #FF8B26;
+  --secondary: #D94F8A;
+  --background: #ffffff;
+  --card: #F6F1E8;
+  --text: #1f1f1f;
+}
+
+*{
+  box-sizing:border-box;
+}
+
+body{
+  margin:0;
+  background:var(--background);
+  color:var(--text);
+  font-family:Arial,sans-serif;
+  overflow-x:hidden;
+}
+
+a{
+  text-decoration:none;
+}

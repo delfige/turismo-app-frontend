@@ -1,0 +1,441 @@
+.packagesGrid {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-top: 1%;
+      max-height: 85vh;
+    overflow-y: auto;
+}
+
+.packageCard {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+
+  background: #ffffff;
+
+  border: 1px solid #ececec;
+  border-radius: 22px;
+
+  padding: 18px;
+
+  transition: 0.25s ease;
+
+  box-shadow:
+    0 4px 14px rgba(0, 0, 0, 0.04);
+}
+
+.packageCard:hover {
+  transform: translateY(-2px);
+
+  border-color: #ffb45e;
+
+  box-shadow:
+    0 10px 24px rgba(0, 0, 0, 0.08);
+}
+
+/* IMAGE */
+
+.packageImage {
+  width: 190px;
+  height: 145px;
+
+  border-radius: 18px;
+
+  overflow: hidden;
+
+  flex-shrink: 0;
+}
+
+.packageImage img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+}
+
+/* CONTENT */
+
+.packageContent {
+  flex: 1;
+
+  display: flex;
+  flex-direction: column;
+
+  justify-content: space-between;
+
+  min-height: 145px;
+}
+
+.packageTop h3 {
+  font-size: 1.15rem;
+  font-weight: 700;
+
+  color: #1f2937;
+
+  margin-bottom: 8px;
+}
+
+.destinationRow {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+
+  color: #6b7280;
+
+  font-size: 0.95rem;
+}
+
+/* INFO */
+
+.packageInfo {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+
+  margin-top: 14px;
+
+  flex-wrap: wrap;
+}
+
+.infoItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  color: #4b5563;
+
+  font-size: 0.92rem;
+}
+
+/* BOTTOM */
+
+.packageBottom {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+
+  gap: 14px;
+
+  margin-top: 18px;
+}
+
+/* PRICE */
+
+.priceTag {
+  background: #fff3e6;
+
+  color: #ff8a00;
+
+  padding: 8px 14px;
+
+  border-radius: 12px;
+
+  font-size: 0.92rem;
+  font-weight: 700;
+      width: fit-content;
+    margin: 1%;
+}
+
+/* STATUS */
+
+.statusBadge {
+  padding: 6px 12px;
+
+  border-radius: 999px;
+
+  font-size: 0.74rem;
+  font-weight: 600;
+}
+
+.activeBadge {
+  background: #ecfdf3;
+  color: #10b981;
+}
+
+.inactiveBadge {
+  background: #fef2f2;
+  color: #ef4444;
+}
+
+/* ACTIONS */
+
+.packageActions {
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+}
+
+.editBtn,
+.deleteBtn {
+  width: auto;
+  height: 38px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  transition: 0.2s ease;
+}
+
+/* EDIT */
+
+.editBtn {
+  background: #fff3e6;
+  color: #ff8a00;
+}
+
+.editBtn:hover {
+  background: #ff8a00;
+  color: white;
+}
+
+/* DELETE */
+
+.deleteBtn {
+  background: #fef2f2;
+  color: #ef4444;
+}
+
+.deleteBtn:hover {
+  background: #ef4444;
+  color: white;
+}
+
+/* CUPOS */
+
+.slotsAvailable {
+  color: #10b981;
+  font-weight: 600;
+}
+
+.slotsLow {
+  color: #f59e0b;
+  font-weight: 600;
+}
+
+.slotsFull {
+  color: #ef4444;
+  font-weight: 700;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+
+  .packageCard {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .packageImage {
+    width: 100%;
+    height: 220px;
+  }
+
+  .packageContent {
+    width: 100%;
+  }
+
+  .packageInfo {
+    gap: 14px;
+  }
+
+  .packageBottom {
+    width: 100%;
+
+    justify-content: space-between;
+
+    flex-wrap: wrap;
+  }
+}
+
+.occupationSection {
+  margin-top: 18px;
+}
+
+.occupationTop {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.occupationLabel {
+  font-size: 13px;
+  color: #71717a;
+}
+
+.occupationPercent {
+  font-size: 13px;
+  font-weight: 700;
+  color: #18181b;
+}
+
+.occupationBar {
+  width: 100%;
+  height: 10px;
+  background: #f3f4f6;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.occupationFill {
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    #ffb86b,
+    #ff7a00
+  );
+  border-radius: 999px;
+}
+
+.travelStatusRow {
+  margin-top: 12px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.travelStatusBadge {
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.travelAvailable {
+  background: #ecfdf3;
+  color: #10b981;
+}
+
+.travelLow {
+  background: #fff7ed;
+  color: #f59e0b;
+}
+
+.travelFull {
+  background: #fef2f2;
+  color: #ef4444;
+}
+
+.travelFinished {
+  background: #f3f4f6;
+  color: #6b7280;
+}
+
+.reservationCount {
+  font-size: 13px;
+  color: #71717a;
+}
+
+.travelerTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.travelerName {
+  font-size: 15px;
+  font-weight: 600;
+  color: #18181b;
+}
+
+.travelerMeta {
+  font-size: 13px;
+  color: #71717a;
+}
+
+.travelersNames {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.travelerPill {
+  background: #fff3e8;
+  color: #ff7a00;
+  padding: 8px 12px;
+  border-radius: 999px;
+  font-size: 13px;
+}
+
+.confirmedBadge {
+  background: #ecfdf3;
+  color: #10b981;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.reservationPrice {
+  margin-top: 16px;
+  font-size: 18px;
+  font-weight: 700;
+  color: #ff7a00;
+}
+
+.emptyTravelers {
+  color: #71717a;
+  font-size: 14px;
+}
+.filterBar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.filterGroup {
+  display: flex;
+  gap: 10px;
+}
+
+.filterBtn {
+  padding: 8px 14px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  background: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.filterBtn:hover {
+  background: #ff8a00;
+  color: white;
+}
+
+.filterBtn.active {
+  background: #111;
+  color: white;
+  border-color: #111;
+}
+
+.badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  padding: 5px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+}
+
+.badge.active {
+  background: #22c55e;
+  color: white;
+}
+
+.badge.inactive {
+  background: #ef4444;
+  color: white;
+}
+
